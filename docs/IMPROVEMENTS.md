@@ -88,7 +88,7 @@ son_24_saat = datetime.now() - timedelta(hours=24)
 | `docs/IMPROVEMENTS.md` | Bu dosya |
 | `screenshots/` | Uygulama ekran görüntüleri |
 | `.env.example` | Ortam değişkeni şablonu |
-| `LICENSE` | MIT lisansı |
+| `LICENSE` | Tüm hakları saklı lisans metni |
 
 **Temizlenen yapı:**
 - Blueprint'ler net sorumluluk sınırlarıyla ayrıldı (`routes/` → sadece HTTP işleme, `services/` → iş mantığı)
