@@ -7,7 +7,7 @@
 [![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square)](https://sqlalchemy.org)
 [![Leaflet](https://img.shields.io/badge/Leaflet.js-1.9-199900?style=flat-square&logo=leaflet&logoColor=white)](https://leafletjs.com)
-[![Lisans](https://img.shields.io/badge/Lisans-MIT-22c55e?style=flat-square)](LICENSE)
+[![Lisans](https://img.shields.io/badge/Lisans-T%C3%BCm%20Haklar%C4%B1%20Sakl%C4%B1-red?style=flat-square)](LICENSE)
 
 *Doğru ürünü, doğru mağazada, doğru zamanda müşteriyle buluştur.*
 
@@ -322,9 +322,13 @@ Tüm korumalı rotalar `@role_required(*rol_idler)` dekoratörüyle güvenli hal
 
 ---
 
-## Lisans
+## Lisans ve Atıf
 
-Bu proje [MIT Lisansı](LICENSE) kapsamında yayınlanmaktadır.
+Copyright (c) 2026 Alperen Yağmur. **Tüm hakları saklıdır.**
+
+Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalanamaz, değiştirilemez, dağıtılamaz veya ticari amaçla kullanılamaz. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *location-finder*, https://github.com/Nereplaa/location-finder
 
 ---
 
